@@ -16,3 +16,4 @@ wheels/
 outputs/*  
 audio/*
 inputs/*
+node_modules
