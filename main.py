@@ -2,6 +2,8 @@ from dotenv import load_dotenv
 import os
 from datetime import datetime
 from utils import (
+import utils.transport
+import utils.session
     record_audio_with_interrupt,
     validate_audio_file,
     reduce_noise,

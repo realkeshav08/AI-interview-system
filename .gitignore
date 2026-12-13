@@ -10,9 +10,10 @@ wheels/
 .venv
 
 # environment variables
-.env
 
 # custom folders
 outputs/*  
 audio/*
 inputs/*
+config.bat
+node_modules
